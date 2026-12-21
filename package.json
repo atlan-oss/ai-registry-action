@@ -12,13 +12,13 @@
     "agent-skills"
   ],
   "license": "Apache-2.0",
-  "homepage": "https://github.com/atlanai/ai-registry-action#readme",
+  "homepage": "https://github.com/atlan-oss/ai-registry-action#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/atlanai/ai-registry-action.git"
+    "url": "git+https://github.com/atlan-oss/ai-registry-action.git"
   },
   "bugs": {
-    "url": "https://github.com/atlanai/ai-registry-action/issues"
+    "url": "https://github.com/atlan-oss/ai-registry-action/issues"
   },
   "engines": {
     "node": ">=24.18.0"

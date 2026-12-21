@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/atlanai/ai-registry-action/actions/workflows/ci.yml"><img src="https://github.com/atlanai/ai-registry-action/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
-  <a href="https://github.com/atlanai/ai-registry-action/releases"><img src="https://img.shields.io/github/v/release/atlanai/ai-registry-action?sort=semver&display_name=release&label=release" alt="Latest release"></a>
+  <a href="https://github.com/atlan-oss/ai-registry-action/actions/workflows/ci.yml"><img src="https://github.com/atlan-oss/ai-registry-action/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI"></a>
+  <a href="https://github.com/atlan-oss/ai-registry-action/releases"><img src="https://img.shields.io/github/v/release/atlan-oss/ai-registry-action?sort=semver&display_name=release&label=release" alt="Latest release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="License: Apache 2.0"></a>
 </p>
 
 Preview every change to your skills and agents on the pull request, and publish them to your registry when it merges.
 
-[ai-registry](https://github.com/atlanai/ai-registry) · [Manifest reference](https://atlanai.github.io/ai-registry/reference/publish/) · [Security](SECURITY.md)
+[ai-registry](https://github.com/atlan-oss/ai-registry) · [Manifest reference](https://docs.getairegistry.com/reference/publish/) · [Security](SECURITY.md)
 
 ## Usage
 
@@ -28,19 +28,19 @@ jobs:
       pull-requests: write
     steps:
       - uses: actions/checkout@v7
-      - uses: atlanai/ai-registry-action@v1
+      - uses: atlan-oss/ai-registry-action@v1
         env:
           AIREG_TOKEN_ACME: ${{ secrets.AIREG_TOKEN_ACME }}
 ```
 
-On a pull request, the action comments with what merging would publish. On `main`, it publishes. It reads your [`.registry/manifest.yml`](https://atlanai.github.io/ai-registry/reference/publish/), the same file `aireg publish` uses locally.
+On a pull request, the action comments with what merging would publish. On `main`, it publishes. It reads your [`.registry/manifest.yml`](https://docs.getairegistry.com/reference/publish/), the same file `aireg publish` uses locally.
 
 [`examples/publish.yml`](examples/publish.yml) is a hardened version with pinned actions and a protected environment for the publish token.
 
 ### With options
 
 ```yaml
-- uses: atlanai/ai-registry-action@v1
+- uses: atlan-oss/ai-registry-action@v1
   with:
     working-directory: platform/agents   # folder with .registry/manifest.yml
     publish: false                       # always preview, never publish

@@ -125,7 +125,7 @@ describe("tracksManifest", () => {
   it("names the usage guide when the manifest is missing", async t => {
     const workspace = await manifestCheckout(t, null);
     assert.throws(() => assertManifest(workspace),
-      /^Error: add \.registry\/manifest\.yml with exports and publish\.to to the repository; see https:\/\/github\.com\/atlanai\/ai-registry-action#quick-start$/);
+      /^Error: add \.registry\/manifest\.yml with exports and publish\.to to the repository; see https:\/\/github\.com\/atlan-oss\/ai-registry-action#quick-start$/);
   });
 });
 

@@ -4,7 +4,7 @@
 
 Don't report security vulnerabilities in public issues, discussions or pull requests.
 
-Report them privately by [opening a draft security advisory](https://github.com/atlanai/ai-registry-action/security/advisories/new) on GitHub. If you can't use GitHub, email [security@atlan.com](mailto:security@atlan.com).
+Report them privately by [opening a draft security advisory](https://github.com/atlan-oss/ai-registry-action/security/advisories/new) on GitHub. If you can't use GitHub, email [security@atlan.com](mailto:security@atlan.com).
 
 Please include:
 
@@ -30,11 +30,11 @@ These are vulnerabilities:
 
 These are not:
 
-- what a skill or agent does once someone installs it. See [ai-registry's security policy](https://github.com/atlanai/ai-registry/blob/main/SECURITY.md) for aireg, its installer and its release files
+- what a skill or agent does once someone installs it. See [ai-registry's security policy](https://github.com/atlan-oss/ai-registry/blob/main/SECURITY.md) for aireg, its installer and its release files
 - changes made by someone with write access to the default branch, the workflow or the protected environment
 - a workflow that passes a token with more access than the job needs
 
-This policy covers this repository's action, its committed bundle and its release tags. Vulnerabilities in aireg itself belong to [ai-registry](https://github.com/atlanai/ai-registry/security/advisories/new).
+This policy covers this repository's action, its committed bundle and its release tags. Vulnerabilities in aireg itself belong to [ai-registry](https://github.com/atlan-oss/ai-registry/security/advisories/new).
 
 ## Supported versions
 

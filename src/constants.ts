@@ -14,7 +14,7 @@ export const MAX_COMMENT_PAGES = 20;
 export const COMMIT_SHA = /^[a-f0-9]{40}$/i;
 
 export const MANIFEST_FILE = ".registry/manifest.yml";
-export const USAGE_URL = "https://github.com/atlanai/ai-registry-action#quick-start";
+export const USAGE_URL = "https://github.com/atlan-oss/ai-registry-action#quick-start";
 export const TOKEN_PREFIX = "AIREG_TOKEN_";
 export const PREVIEW_MARKER = "<!-- aireg-publish-preview -->";
 export const PUBLISH_FAILURE_MARKER = "<!-- aireg-publish-failure -->";
@@ -22,9 +22,9 @@ export const PUBLISH_FAILURE_MARKER = "<!-- aireg-publish-failure -->";
 export const CLAUDE_CODE_URL = "https://claude.ai/code/new";
 export const CODEX_URL = "https://chatgpt.com/codex/deeplink";
 export const MAX_FIX_PROMPT_CHARS = 2000;
-export const AI_REGISTRY_URL = "https://github.com/atlanai/ai-registry";
+export const AI_REGISTRY_URL = "https://github.com/atlan-oss/ai-registry";
 // The fix buttons, served from the published action; versioned with its major tag.
-export const ASSETS_URL = "https://raw.githubusercontent.com/atlanai/ai-registry-action/v1/docs/assets";
+export const ASSETS_URL = "https://raw.githubusercontent.com/atlan-oss/ai-registry-action/v1/docs/assets";
 export const RUNTIME_PREFIX = "aireg-publish-";
 export const BASE_CHECKOUT_PREFIX = "aireg-publish-base-";
 

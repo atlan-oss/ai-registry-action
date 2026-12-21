@@ -2,6 +2,10 @@
 
 This project follows [semantic versioning](https://semver.org/). Within a major version, releases keep documented inputs and outputs compatible, and the moving `v1` tag follows the latest `1.x` release.
 
+## Unreleased
+
+- The action moved to the `atlan-oss` organization: workflows should use `atlan-oss/ai-registry-action`, and comment links and images point there. The ai-registry docs live at https://docs.getairegistry.com/.
+
 ## 1.0.1 - 2026-10-27
 
 - A dry run on a branch other than the default branch no longer receives registry tokens, since that branch's manifest is unreviewed.
