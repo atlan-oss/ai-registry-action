@@ -27,7 +27,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: atlanai/ai-registry-action@v1
+      - uses: atlan-oss/ai-registry-action@v1
         env:
           AIREG_TOKEN_ACME: ${{ secrets.AIREG_TOKEN_ACME }}
 
@@ -46,6 +46,6 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: atlanai/ai-registry-action@v1
+      - uses: atlan-oss/ai-registry-action@v1
         env:
           AIREG_TOKEN_ACME: ${{ secrets.AIREG_TOKEN_ACME }}

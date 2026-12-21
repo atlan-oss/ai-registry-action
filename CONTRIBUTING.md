@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for improving ai-registry Action. Bug reports and focused pull requests are welcome. Problems with aireg itself, adapters or the manifest format belong in [ai-registry](https://github.com/atlanai/ai-registry).
+Thanks for improving ai-registry Action. Bug reports and focused pull requests are welcome. Problems with aireg itself, adapters or the manifest format belong in [ai-registry](https://github.com/atlan-oss/ai-registry).
 
 Security vulnerabilities do not belong in public issues; follow [SECURITY.md](SECURITY.md) instead.
 

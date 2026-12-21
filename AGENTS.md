@@ -2,7 +2,7 @@
 
 This file is canonical; `CLAUDE.md` is a relative symlink to it. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the shared workflow and [the architecture](docs/ARCHITECTURE.md) before changing the action.
 
-ai-registry Action is a Node 24 GitHub Action (`action.yml`, `dist/index.mjs`) that previews and publishes an [ai-registry](https://github.com/atlanai/ai-registry) manifest's exports with `aireg`. It is vendor-neutral: examples use the synthetic `acme`, and nothing may assume a particular registry host or adapter.
+ai-registry Action is a Node 24 GitHub Action (`action.yml`, `dist/index.mjs`) that previews and publishes an [ai-registry](https://github.com/atlan-oss/ai-registry) manifest's exports with `aireg`. It is vendor-neutral: examples use the synthetic `acme`, and nothing may assume a particular registry host or adapter.
 
 ## Commands
 

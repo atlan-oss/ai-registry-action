@@ -1,6 +1,6 @@
 # Architecture and threat model
 
-ai-registry Action is a JavaScript action on the `node24` runtime (`action.yml`, bundle `dist/index.mjs`). It previews and publishes the exports an [ai-registry](https://github.com/atlanai/ai-registry) manifest declares, by running `aireg`. It has no database, daemon, telemetry or persistent state; git history and the registries own durable state. It has no runtime dependencies: the bundle is the TypeScript source in `src/`, compiled by `npm run build` and committed.
+ai-registry Action is a JavaScript action on the `node24` runtime (`action.yml`, bundle `dist/index.mjs`). It previews and publishes the exports an [ai-registry](https://github.com/atlan-oss/ai-registry) manifest declares, by running `aireg`. It has no database, daemon, telemetry or persistent state; git history and the registries own durable state. It has no runtime dependencies: the bundle is the TypeScript source in `src/`, compiled by `npm run build` and committed.
 
 ## Source layout
 

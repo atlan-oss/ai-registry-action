@@ -1,5 +1,5 @@
 name: Bug report
-description: Report reproducible incorrect behavior in ai-registry Action. Problems with aireg itself belong in atlanai/ai-registry.
+description: Report reproducible incorrect behavior in ai-registry Action. Problems with aireg itself belong in atlan-oss/ai-registry.
 title: "[Bug]: "
 labels: [bug]
 body:
